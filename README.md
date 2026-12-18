@@ -25,6 +25,15 @@ source $DOTFILES/starship/.starship
 source $DOTFILES/.golang
 ```
 
+# Git
+
+Add a `~/.gitconfig.local` with that machine's identity:
+
+```ini
+[user]
+	email = you@example.com
+```
+
 # Shell
 
 Setup the shell as described in the zsh [README.md](zsh/README.md).

@@ -1,9 +1,11 @@
-[credential]
-	helper = store
 [user]
 	name = CatherineThompson
-	email = cathythompson0915@gmail.com
+	useConfigOnly = true
 [core]
 	editor = vim
 [push]
 	autoSetupRemote = true
+[transfer]
+	fsckObjects = true
+[include]
+	path = ~/.gitconfig.local
