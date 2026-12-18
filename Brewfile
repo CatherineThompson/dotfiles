@@ -15,7 +15,6 @@ brew "fzf"
 brew "coreutils"
 brew "tree"
 brew "wget"
-brew "sevenzip"
 
 # Git & GitHub
 brew "gh"
@@ -47,15 +46,21 @@ brew "argocd"
 brew "protobuf"
 brew "grpcurl"
 
-# Databases & data
+# Databases
 brew "libpq"
-brew "redis"
-brew "kcat"
-brew "duckdb"
-cask "dbeaver-community"
-
-# Cloud
-cask "gcloud-cli"
 
 # Media
 brew "ffmpeg"
+
+if ENV["HOMEBREW_DOTFILES_ENV"] == "weave"
+  brew "sevenzip"
+
+  # Databases & data
+  brew "redis"
+  brew "kcat"
+  brew "duckdb"
+  cask "dbeaver-community"
+
+  # Cloud
+  cask "gcloud-cli"
+end

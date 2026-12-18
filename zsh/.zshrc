@@ -14,4 +14,6 @@ plugins=(
 
 source $ZSH/oh-my-zsh.sh
 source $DOTFILES/.dotconfig
+# brew strips non-HOMEBREW_ env vars before evaluating the Brewfile
+export HOMEBREW_DOTFILES_ENV=$DOTFILES_ENV
 

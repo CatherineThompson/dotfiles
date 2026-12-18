@@ -6,23 +6,20 @@ Symlinks are managed with [GNU Stow](https://www.gnu.org/software/stow/). From
 the repo root:
 
 ```sh
-stow vim git tmux zsh alacritty ghostty
+stow vim git tmux zsh ghostty
 ```
 
-`starship`, `postgres`, `tailscale`, and `golang` are sourced in place from
-`.dotconfig` and are not stowed.
+`starship` is sourced from `.dotconfig` instead of stowed.
 
 # Config
 
-Add a `.dotconfig` file to source the dotfiles.
-
-Example:
+Create a `.dotconfig` in the repo root. Set `DOTFILES_ENV` to `home` or
+`weave`.
 
 ```sh
 export DOTFILES_ENV=home
 
 source $DOTFILES/starship/.starship
-source $DOTFILES/.golang
 ```
 
 # Git
