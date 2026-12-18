@@ -8,7 +8,6 @@ export DOTFILES="$HOME/dotfiles"
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
 plugins=(
-	vi-mode
 	zsh-autosuggestions
 	zsh-syntax-highlighting
 )
@@ -16,5 +15,3 @@ plugins=(
 source $ZSH/oh-my-zsh.sh
 source $DOTFILES/.dotconfig
 
-# vi-mode settings
-VI_MODE_SET_CURSOR=true
