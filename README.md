@@ -27,7 +27,8 @@ source $DOTFILES/.golang
 
 # Git
 
-Add a `~/.gitconfig.local` with that machine's identity:
+Create a `~/.gitconfig` with that machine's identity. It overrides the shared
+config, and global git changes are written to it, so it must exist:
 
 ```ini
 [user]

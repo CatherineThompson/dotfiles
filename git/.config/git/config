@@ -7,5 +7,3 @@
 	autoSetupRemote = true
 [transfer]
 	fsckObjects = true
-[include]
-	path = ~/.gitconfig.local
