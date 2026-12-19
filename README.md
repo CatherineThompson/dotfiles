@@ -32,6 +32,15 @@ config, and global git changes are written to it, so it must exist:
 	email = you@example.com
 ```
 
+# Agents
+
+Shared agent instructions live in [agents/AGENTS.md](agents/AGENTS.md). Create
+a `~/.claude/CLAUDE.md` that imports them:
+
+```markdown
+@~/dotfiles/agents/AGENTS.md
+```
+
 # Shell
 
 Setup the shell as described in the zsh [README.md](zsh/README.md).
