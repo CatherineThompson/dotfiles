@@ -24,7 +24,6 @@ brew "go"
 brew "golangci-lint"
 
 # Python
-brew "python@3.13"
 brew "uv"
 
 # Docker / containers
