@@ -1,25 +1,50 @@
 # Dotfiles
 
+Clone this repo to `~/dotfiles`.
+
+# Prerequisites
+
+- [Homebrew](https://brew.sh)
+- [Oh My Zsh](https://ohmyz.sh) with the
+  [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions/blob/master/INSTALL.md)
+  and
+  [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/INSTALL.md)
+  plugins
+- [Tmux Plugin Manager](https://github.com/tmux-plugins/tpm)
+
+# Config
+
+Create a `.dotconfig` in the repo root. Set `DOTFILES_ENV` to `home` or
+another environment.
+
+```sh
+export DOTFILES_ENV=home
+```
+
 # Symlinks
 
 Symlinks are managed with [GNU Stow](https://www.gnu.org/software/stow/). From
 the repo root:
 
 ```sh
+brew install stow
 stow vim git tmux zsh ghostty
 ```
 
-`starship` is sourced from `.dotconfig` instead of stowed.
+Then open a new shell.
 
-# Config
+# Homebrew
 
-Create a `.dotconfig` in the repo root. Set `DOTFILES_ENV` to `home` or
-`weave`.
+All packages are declared in the [Brewfile](Brewfile). Install them with:
 
 ```sh
-export DOTFILES_ENV=home
+brew bundle install --file=Brewfile
+```
 
-source $DOTFILES/starship/.starship
+Verify everything is installed:
+
+```sh
+brew bundle check --file=Brewfile
 ```
 
 # Git
@@ -39,22 +64,4 @@ a `~/.claude/CLAUDE.md` that imports them:
 
 ```markdown
 @~/dotfiles/agents/AGENTS.md
-```
-
-# Shell
-
-Setup the shell as described in the zsh [README.md](zsh/README.md).
-
-# Homebrew
-
-All packages are declared in the [Brewfile](Brewfile). Install them with:
-
-```sh
-brew bundle install --file=Brewfile
-```
-
-Verify everything is installed:
-
-```sh
-brew bundle check --file=Brewfile
 ```
