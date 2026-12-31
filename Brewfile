@@ -10,6 +10,7 @@ cask "font-meslo-lg-nerd-font"
 # Shell & terminal
 brew "starship"
 brew "tmux"
+brew "herdr"
 brew "stow"
 brew "fzf"
 brew "coreutils"

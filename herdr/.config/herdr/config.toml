@@ -1,0 +1,30 @@
+# Mirrors ~/.tmux.conf where herdr has an equivalent.
+onboarding = false
+
+[theme]
+# Follow Ghostty's palette
+name = "terminal"
+
+[keys]
+prefix = "ctrl+s"
+
+# tmux defaults
+detach = "prefix+d"
+rename_tab = "prefix+comma"
+close_tab = "prefix+ampersand"
+
+# tmux defaults + tmux-pain-control
+split_vertical = ["prefix+|", "prefix+%"]
+split_horizontal = ["prefix+minus", "prefix+_", "prefix+\""]
+move_tab_previous = "prefix+<"
+move_tab_next = "prefix+>"
+resize_pane_left = "prefix+shift+h"
+resize_pane_down = "prefix+shift+j"
+resize_pane_up = "prefix+shift+k"
+resize_pane_right = "prefix+shift+l"
+
+# Moved off prefix+shift+hjkl, which now resizes
+swap_pane_left = "prefix+alt+h"
+swap_pane_down = "prefix+alt+j"
+swap_pane_up = "prefix+alt+k"
+swap_pane_right = "prefix+alt+l"

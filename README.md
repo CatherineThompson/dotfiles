@@ -28,7 +28,7 @@ the repo root:
 
 ```sh
 brew install stow
-stow vim git tmux zsh ghostty
+stow vim git tmux zsh ghostty herdr
 ```
 
 Then open a new shell.
