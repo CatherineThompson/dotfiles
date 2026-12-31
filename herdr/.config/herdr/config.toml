@@ -1,21 +1,12 @@
 # Mirrors ~/.tmux.conf where herdr has an equivalent.
 onboarding = false
 
-[theme]
-# Follow Ghostty's palette
-name = "terminal"
-
 [keys]
 prefix = "ctrl+s"
 
-# tmux defaults
-detach = "prefix+d"
-rename_tab = "prefix+comma"
-close_tab = "prefix+ampersand"
-
-# tmux defaults + tmux-pain-control
-split_vertical = ["prefix+|", "prefix+%"]
-split_horizontal = ["prefix+minus", "prefix+_", "prefix+\""]
+# tmux-pain-control
+split_vertical = ["prefix+|"]
+split_horizontal = ["prefix+minus", "prefix+_"]
 move_tab_previous = "prefix+<"
 move_tab_next = "prefix+>"
 resize_pane_left = "prefix+shift+h"
