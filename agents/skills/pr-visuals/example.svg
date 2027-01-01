@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300">
+<!-- Claim: only the collectors and Grafana can reach the new log store. -->
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="context-stroke" stroke-width="1.5"/></marker>
+</defs>
+<rect x=".5" y=".5" width="959" height="299" rx="12" fill="#ffffff" stroke="#d8dee4"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" font-size="14" stroke-width="1.2">
+
+<!-- new parts: dark outlines -->
+<g fill="none" stroke="#1f2328">
+<rect x="40" y="46" width="200" height="60" rx="6"/>
+<rect x="430" y="120" width="200" height="60" rx="6"/>
+</g>
+<g fill="#1f2328" stroke="none" text-anchor="middle" font-weight="700">
+<text x="140" y="72">Collector (new)</text>
+<text x="530" y="146">VictoriaLogs (new)</text>
+</g>
+
+<!-- existing parts: pale outlines, grey text -->
+<g fill="none" stroke="#d1d9e0">
+<rect x="40" y="194" width="200" height="60" rx="6"/>
+<rect x="760" y="120" width="170" height="60" rx="6"/>
+</g>
+<g fill="#59636e" stroke="none" text-anchor="middle" font-weight="700">
+<text x="140" y="220">Grafana</text>
+<text x="845" y="146">Any other pod</text>
+</g>
+
+<!-- details and arrow labels -->
+<g fill="#59636e" stroke="none" font-size="13">
+<g text-anchor="middle">
+<text x="140" y="92">one per node</text>
+<text x="530" y="166">port 9428</text>
+<text x="140" y="240">namespace: monitoring</text>
+<text x="845" y="166">any namespace</text>
+</g>
+<text x="298" y="78">sends logs</text>
+<text x="298" y="232">searches logs</text>
+</g>
+<g fill="none" stroke="#1f2328">
+<path d="M244 76L426 138" marker-end="url(#arrow)"/>
+<path d="M244 224L426 162" marker-end="url(#arrow)"/>
+</g>
+
+<!-- accent: the boundary and what it blocks -->
+<g fill="none" stroke="#cf222e">
+<rect x="400" y="40" width="260" height="220" rx="6" stroke-dasharray="5 5"/>
+<path d="M756 150H674"/>
+<path d="M654 144l12 12m0-12l-12 12" stroke-width="2.2"/>
+</g>
+<g fill="#cf222e" stroke="none">
+<text x="416" y="66" font-weight="700">NetworkPolicy (new)</text>
+<text x="714" y="138" font-size="13" text-anchor="middle">blocked</text>
+</g>
+</g>
+</svg>

@@ -72,3 +72,9 @@ starting a session:
 ```sh
 claude --append-system-prompt "$(agent-prompt orchestrator)"
 ```
+
+Skills live in [agents/skills](agents/skills). Link each into Claude Code:
+
+```sh
+ln -s ~/dotfiles/agents/skills/pr-visuals ~/.claude/skills/pr-visuals
+```
