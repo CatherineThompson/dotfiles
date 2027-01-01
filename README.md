@@ -65,3 +65,10 @@ a `~/.claude/CLAUDE.md` that imports them:
 ```markdown
 @~/dotfiles/agents/AGENTS.md
 ```
+
+Opt-in role prompts live in [agents/prompts](agents/prompts). Pass one when
+starting a session:
+
+```sh
+claude --append-system-prompt "$(agent-prompt orchestrator)"
+```
