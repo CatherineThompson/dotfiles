@@ -51,6 +51,7 @@ brew "libpq"
 
 # Media
 brew "ffmpeg"
+brew "resvg"
 
 if ENV["HOMEBREW_DOTFILES_ENV"] == "weave"
   brew "sevenzip"

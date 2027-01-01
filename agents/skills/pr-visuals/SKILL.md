@@ -23,12 +23,10 @@ See [example.svg](example.svg). Copy its style, not its layout.
 Work in a temp folder. Never commit the image or its source, or create a branch for them.
 
 ```sh
-"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless \
-  --screenshot="$PWD/diagram.png" --window-size=960,360 \
-  --force-device-scale-factor=2 "$PWD/diagram.svg"
+resvg --zoom 2 diagram.svg diagram.png
 ```
 
-Match `--window-size` to the SVG's width and height. Look at the PNG before using it, and fix labels that collide with lines or overflow their boxes.
+If `resvg` is missing, install it with `brew install resvg`. Look at the PNG before using it, and fix labels that collide with lines or overflow their boxes.
 
 ## Attach
 
