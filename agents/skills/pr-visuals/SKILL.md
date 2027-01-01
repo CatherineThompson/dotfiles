@@ -14,9 +14,18 @@ Draw a hand-written SVG, render it to PNG, and attach it with `gh`. Never use Me
 - Take names, ports and arrow directions from the code, not from memory.
 - Label the arrows ("sends logs", not a bare line) and put labels on the marks themselves instead of in a legend.
 - Use a `viewBox` about 960 wide, text 13px or larger, and system fonts.
-- Paint a solid background so it reads in GitHub's light and dark themes.
 
-See [example.svg](example.svg). Copy its style, not its layout.
+Keep the style minimal, as in [example.svg](example.svg). Copy its style, not its layout:
+
+| Part | Style |
+|---|---|
+| Background | White card, `#d8dee4` border, 12px corners, so it reads in GitHub's light and dark themes |
+| New or changed | `#1f2328` outline and bold title, no fill |
+| Existing | `#d1d9e0` outline, `#59636e` title |
+| Arrows | `#1f2328`, with `#59636e` labels |
+| Accent | `#cf222e`, only for the one thing the reader must notice |
+
+Lines are about 1.2px wide.
 
 ## Render
 
